@@ -1,0 +1,88 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.EntryPointFilePath = 
+build_property.RootNamespace = SMS_MT5
+build_property.RootNamespace = SMS_MT5
+build_property.ProjectDir = M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Identity/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWRlbnRpdHlcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Identity/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWRlbnRpdHlcUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Message/AddContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxBZGRDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Message/Chat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxDaGF0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Message/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Payment/Checkout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudFxDaGVja291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Payment/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGF5bWVudFxTdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Services/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Services/Review.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcUmV2aWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[M:/M.Mubashir/Dot Net Practice Files/PAST PROJ/Project Join/PT5/SMS MT5/SMS MT5/SMS MT5/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-3x0nb1v83q

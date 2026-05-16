@@ -1,0 +1,28 @@
+﻿@model SMS_MT5.Models.Contact
+@{
+    ViewData["Title"] = "Add Contact";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card shadow p-4">
+    <h3 class="mb-4 text-primary"><i class="fa fa-user-plus"></i> Add Contact</h3>
+    <form asp-action="AddContact" method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="form-group mb-2">
+            <label>First Name</label>
+            <input asp-for="FirstName" class="form-control" />
+        </div>
+        <div class="form-group mb-2">
+            <label>Last Name</label>
+            <input asp-for="LastName" class="form-control" />
+        </div>
+        <div class="form-group mb-3">
+            <label>Number</label>
+            <input asp-for="Number" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" class="btn btn-secondary ms-2">Back</a>
+    </form>
+</div>

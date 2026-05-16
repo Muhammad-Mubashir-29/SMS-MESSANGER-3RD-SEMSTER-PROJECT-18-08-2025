@@ -1,0 +1,117 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject SMS_MT5.Data.ApplicationDbContext db
+@inject IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - SMS Messenger</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .sidebar {
+            background: linear-gradient(180deg, #0d6efd, #6610f2);
+            color: white;
+            height: 100vh;
+            width: 260px;
+        }
+
+            .sidebar a {
+                color: white;
+                padding: 10px;
+                display: block;
+                text-decoration: none;
+            }
+
+                .sidebar a:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    border-radius: 5px;
+                }
+
+        .navbar-custom {
+            background-color: #6610f2 !important;
+        }
+
+        .activation-btn {
+            background: #ffc107;
+            color: #212529 !important;
+            font-weight: bold;
+            padding: 6px 16px;
+            border-radius: 30px;
+            box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+            transition: all 0.3s ease-in-out;
+            text-decoration: none !important;
+            display: inline-block;
+        }
+
+            .activation-btn:hover {
+                background: #ffcd39;
+                box-shadow: 0 0 12px rgba(255, 193, 7, 1);
+                transform: scale(1.05);
+                text-decoration: none;
+            }
+    </style>
+</head>
+<body class="d-flex">
+    <!-- Sidebar -->
+    <div class="sidebar p-3">
+        <h4 class="text-center mb-4"><i class="fa fa-envelope"></i> SMS MT5</h4>
+        <a asp-controller="Message" asp-action="Index"><i class="fa fa-home"></i> Dashboard</a>
+        <a asp-controller="Message" asp-action="AddContact"><i class="fa fa-user-plus"></i> Add Contact</a>
+        <a asp-controller="Identity" asp-action="Logout"><i class="fa fa-sign-out-alt"></i> Logout</a>
+
+        <hr class="text-white" />
+        <h6>Contacts</h6>
+        <ul class="list-unstyled" id="contactList">
+            @if (db.Contacts != null && db.Contacts.Any())
+            {
+                foreach (var contact in db.Contacts.OrderByDescending(c => c.Id).Take(10).ToList())
+                {
+                    <li>
+                        <a asp-controller="Message" asp-action="Chat" asp-route-id="@contact.Id">
+                            <i class="fa fa-user"></i> @contact.FirstName @contact.LastName
+                        </a>
+                    </li>
+                }
+            }
+            else
+            {
+                <li class="text-white-50">No contacts found</li>
+            }
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-grow-1">
+        <nav class="navbar navbar-expand navbar-dark navbar-custom shadow-sm">
+            <div class="container-fluid justify-content-between">
+                <!-- Left side navbar -->
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="activation-btn" asp-controller="Services" asp-action="Index">
+                            <i class="fas fa-bolt"></i> Activation
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Right side user info -->
+                <span class="text-white fw-bold me-3">
+                    Hello, @(HttpContextAccessor.HttpContext?.Session?.GetString("Username") ?? "Guest")
+                </span>
+            </div>
+        </nav>
+
+        <div class="container py-4">
+            @RenderBody()
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,38 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Activated!";
+}
+<style>
+    .success-card {
+        max-width: 640px;
+        margin: 0 auto;
+        border-radius: 14px
+    }
+
+    .big-icon {
+        font-size: 2.2rem
+    }
+</style>
+
+<div class="container">
+    <div class="card shadow success-card">
+        <div class="card-header bg-success text-white d-flex align-items-center">
+            <span class="big-icon me-2">✅</span>
+            <strong>Services Activated Successfully</strong>
+        </div>
+        <div class="card-body">
+            <p class="mb-3">The following services are now active on your account:</p>
+            <ul class="list-group mb-3">
+                @foreach (var name in Model)
+                {
+                    <li class="list-group-item d-flex align-items-center">
+                        <span class="me-2">🔓</span> @name
+                    </li>
+                }
+            </ul>
+            <div class="text-end">
+                <a asp-controller="Services" asp-action="Index" class="btn btn-outline-primary">Back to Services</a>
+            </div>
+        </div>
+    </div>
+</div>

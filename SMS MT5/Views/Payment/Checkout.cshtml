@@ -1,0 +1,53 @@
+﻿@model SMS_MT5.ViewModels.CheckoutViewModel
+@{
+    ViewData["Title"] = "Secure Payment";
+}
+<style>
+    .pay-card {
+        max-width: 560px;
+        margin: 0 auto;
+        border-radius: 14px
+    }
+
+    .pay-btn {
+        min-width: 120px
+    }
+</style>
+
+<div class="container">
+    <div class="card shadow pay-card">
+        <div class="card-header bg-primary text-white">
+            <strong>Payment Processing</strong>
+        </div>
+        <div class="card-body">
+            <p class="mb-4">Amount to Pay: <strong>Rs @Model.Amount</strong></p>
+
+            <form asp-action="Confirm" method="post">
+                @foreach (var id in Model.SelectedServiceIds)
+                {
+                    <input type="hidden" name="SelectedServiceIds" value="@id" />
+                }
+                <input type="hidden" name="Amount" value="@Model.Amount" />
+
+                <div class="mb-3">
+                    <label class="form-label">Card Number</label>
+                    <input name="CardNumber" class="form-control" placeholder="4111 1111 1111 1111" required />
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Expiry (MM/YY)</label>
+                        <input name="Expiry" class="form-control" placeholder="12/27" required />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">CVV</label>
+                        <input name="CVV" class="form-control" placeholder="123" required />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-end">
+                    <button class="btn btn-primary pay-btn" type="submit">Pay Now</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

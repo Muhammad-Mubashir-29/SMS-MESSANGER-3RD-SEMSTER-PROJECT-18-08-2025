@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\models\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\models\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\viewmodels\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\viewmodels\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|m:\\m.mubashir\\project join\\pt5\\sms mt5\\sms mt5\\sms mt5\\controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F077FAB-F120-4EE6-ABFA-B389A5CB9201}|SMS MT5\\SMS MT5.csproj|solutionrelative:sms mt5\\controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Program.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Program.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Program.cs",
+              "RelativeToolTip": "SMS MT5\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:25:31.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\ViewModels\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\ViewModels\\CheckoutViewModel.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\ViewModels\\CheckoutViewModel.cs",
+              "RelativeToolTip": "SMS MT5\\ViewModels\\CheckoutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:24:30.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\UserService.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Models\\UserService.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\UserService.cs",
+              "RelativeToolTip": "SMS MT5\\Models\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:24:22.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Models\\User.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\User.cs",
+              "RelativeToolTip": "SMS MT5\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:24:15.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Message.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Models\\Message.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\Message.cs",
+              "RelativeToolTip": "SMS MT5\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:24:03.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Models\\Contact.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Models\\Contact.cs",
+              "RelativeToolTip": "SMS MT5\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:23:26.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SMS MT5\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:22:59.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Controllers\\PaymentController.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "SMS MT5\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:22:42.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Controllers\\MessageController.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "SMS MT5\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowC8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:22:21.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IdentityController.cs",
+              "DocumentMoniker": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\IdentityController.cs",
+              "RelativeDocumentMoniker": "SMS MT5\\Controllers\\IdentityController.cs",
+              "ToolTip": "M:\\M.Mubashir\\Project Join\\PT5\\SMS MT5\\SMS MT5\\SMS MT5\\Controllers\\IdentityController.cs",
+              "RelativeToolTip": "SMS MT5\\Controllers\\IdentityController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswBAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:22:00.651Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

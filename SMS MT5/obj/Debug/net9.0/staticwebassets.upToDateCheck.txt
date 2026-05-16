@@ -1,0 +1,125 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\css\site.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\favicon.ico
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\js\site.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation\dist\additional-methods.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery-validation\LICENSE.md
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.min.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.slim.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.slim.min.js
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\dist\jquery.slim.min.map
+M:\M.Mubashir\Dot Net Practice Files\PAST PROJ\Project Join\PT5\SMS MT5\SMS MT5\SMS MT5\wwwroot\lib\jquery\LICENSE.txt
